@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Realtime Chat</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+
+    <div class="login-card" id="login">
+
+    <h1>Realtime Chat</h1>
+
+    <p>Регистрация</p>
+
+    <input type="text"
+           id="username"
+           placeholder="Имя">
+
+    <input type="password"
+           id="password"
+           placeholder="Пароль">
+
+    <button onclick="joinChat()">
+        Войти
+    </button>
+
+</div>
+
+    <div class="chat-card hidden" id="chat">
+
+        <div class="topbar">
+
+            <div class="logo">
+
+                <div class="online-dot"></div>
+
+                <span>Online Chat</span>
+
+            </div>
+
+            <div id="currentUser"></div>
+
+        </div>
+
+        <div id="messages"></div>
+
+        <div class="input-area">
+
+            <input type="text"
+                   id="messageInput"
+                   placeholder="Введите сообщение...">
+
+            <button onclick="sendMessage()">
+                ➤
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
